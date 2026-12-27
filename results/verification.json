@@ -1,0 +1,138 @@
+{
+  "source": "https://github.com/zalandoresearch/fashion-mnist",
+  "source_files": {
+    "train-images-idx3-ubyte.gz": {
+      "md5": "8d4fb7e6c68d591d4c3dfef9ec88bf0d",
+      "bytes": 26421880
+    },
+    "train-labels-idx1-ubyte.gz": {
+      "md5": "25c81989df183df01b3e8a0aad5dffbe",
+      "bytes": 29515
+    },
+    "t10k-images-idx3-ubyte.gz": {
+      "md5": "bef4ecab320f06d8554ea6380940ec79",
+      "bytes": 4422102
+    },
+    "t10k-labels-idx1-ubyte.gz": {
+      "md5": "bb300cfdad3c16e7a12a480ee83cd310",
+      "bytes": 5148
+    }
+  },
+  "splits": {
+    "val": {
+      "n": 2000,
+      "per_class": [
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "train_pool": {
+      "n": 58000,
+      "per_class": [
+        5800,
+        5800,
+        5800,
+        5800,
+        5800,
+        5800,
+        5800,
+        5800,
+        5800,
+        5800
+      ]
+    },
+    "train_IR1": {
+      "n": 6600,
+      "per_class": [
+        660,
+        660,
+        660,
+        660,
+        660,
+        660,
+        660,
+        660,
+        660,
+        660
+      ]
+    },
+    "train_IR5": {
+      "n": 6600,
+      "per_class": [
+        220,
+        1100,
+        220,
+        220,
+        1100,
+        1100,
+        220,
+        1100,
+        220,
+        1100
+      ]
+    },
+    "train_IR10": {
+      "n": 6600,
+      "per_class": [
+        120,
+        1200,
+        120,
+        120,
+        1200,
+        1200,
+        120,
+        1200,
+        120,
+        1200
+      ]
+    },
+    "test_full": {
+      "n": 10000,
+      "per_class": [
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000
+      ]
+    },
+    "test_IR5_aux": {
+      "n": 3000,
+      "per_class": [
+        100,
+        500,
+        100,
+        100,
+        500,
+        500,
+        100,
+        500,
+        100,
+        500
+      ]
+    }
+  },
+  "split_seed": 314159,
+  "test_subset_seed": 271828,
+  "train_validation_overlap": {
+    "IR1": 0,
+    "IR5": 0,
+    "IR10": 0
+  },
+  "split_indices_sha256": "d52e9e6b767221bd54c528baa2349b64e55e6ab4fce6fef8e3c72853ba270872",
+  "numpy": "2.3.5",
+  "matplotlib": "3.10.8"
+}

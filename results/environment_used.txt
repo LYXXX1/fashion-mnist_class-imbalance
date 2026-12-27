@@ -1,0 +1,8 @@
+Python: 3.13.5
+Interpreter: /opt/pyvenv/bin/python
+Platform: Linux-6.18.64-x86_64-with-glibc2.41
+NumPy: 2.3.5
+Matplotlib: 3.10.8
+PyTorch: 2.10.0+cpu
+CUDA available: False
+Training device: CPU

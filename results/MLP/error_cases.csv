@@ -1,0 +1,4 @@
+﻿test_index,true_class,baseline_prediction,weighted_prediction,condition,seed
+26,6,4,6,IR10,42
+135,6,4,4,IR10,42
+17,4,4,6,IR10,42

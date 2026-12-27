@@ -1,0 +1,5 @@
+numpy==2.3.5
+matplotlib==3.10.8
+torch>=2.2
+reportlab>=4.0
+Pillow>=10.0

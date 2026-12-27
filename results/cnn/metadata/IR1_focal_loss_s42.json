@@ -1,0 +1,29 @@
+{
+  "architecture": "SmallCNN-Conv(1,16)-Pool-Conv(16,32)-Pool-FC(1568,64,10)",
+  "configuration": {
+    "network": "Flatten(784)-Linear(784,64)-ReLU-Linear(64,32)-ReLU-Linear(32,10)",
+    "optimizer": "Adam",
+    "learning_rate": 0.001,
+    "batch_size": 128,
+    "epochs": 8,
+    "focal_gamma": 2,
+    "samples_per_epoch": 6600,
+    "checkpoint_metric": "validation_macro_f1",
+    "focal_alpha": 1,
+    "device": "CPU",
+    "blas_threads": 1
+  },
+  "code_sha256": "627a7ddac946f64ebcc93b6887e67c86d71eaa32bb351af2567cc017550bdd32",
+  "split_sha256": "d52e9e6b767221bd54c528baa2349b64e55e6ab4fce6fef8e3c72853ba270872",
+  "condition": "IR1",
+  "strategy": "focal_loss",
+  "seed": 42,
+  "torch": "2.10.0+cpu",
+  "numpy": "2.3.5",
+  "python": "3.13.5",
+  "device": "CPU",
+  "parameter_count": 105866,
+  "best_epoch": 8,
+  "val_macro_f1": 0.830686900728925,
+  "runtime_sec": 13.687
+}

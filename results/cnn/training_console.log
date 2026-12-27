@@ -1,0 +1,36 @@
+CNN IR1_baseline_ce_s42 已完成，跳过
+CNN IR1_baseline_ce_s123 已完成，跳过
+CNN IR1_baseline_ce_s2026 val_MacroF1=0.8375 epoch=7 time=14.7s
+CNN IR1_oversampling_s42 val_MacroF1=0.8300 epoch=7 time=14.7s
+CNN IR1_oversampling_s123 val_MacroF1=0.8482 epoch=8 time=15.4s
+CNN IR1_oversampling_s2026 val_MacroF1=0.8375 epoch=7 time=13.6s
+CNN IR1_weighted_ce_s42 val_MacroF1=0.8300 epoch=7 time=13.6s
+CNN IR1_weighted_ce_s123 val_MacroF1=0.8482 epoch=8 time=14.5s
+CNN IR1_weighted_ce_s2026 val_MacroF1=0.8375 epoch=7 time=14.0s
+CNN IR1_focal_loss_s42 val_MacroF1=0.8307 epoch=8 time=13.7s
+CNN IR1_focal_loss_s123 val_MacroF1=0.8571 epoch=8 time=14.1s
+CNN IR1_focal_loss_s2026 val_MacroF1=0.8337 epoch=7 time=14.6s
+CNN IR5_baseline_ce_s42 val_MacroF1=0.7837 epoch=5 time=13.4s
+CNN IR5_baseline_ce_s123 val_MacroF1=0.7907 epoch=7 time=15.6s
+CNN IR5_baseline_ce_s2026 val_MacroF1=0.7925 epoch=7 time=14.7s
+CNN IR5_oversampling_s42 val_MacroF1=0.8320 epoch=8 time=13.2s
+CNN IR5_oversampling_s123 val_MacroF1=0.8342 epoch=7 time=14.6s
+CNN IR5_oversampling_s2026 val_MacroF1=0.8146 epoch=8 time=14.9s
+CNN IR5_weighted_ce_s42 val_MacroF1=0.8228 epoch=7 time=14.7s
+CNN IR5_weighted_ce_s123 val_MacroF1=0.8287 epoch=8 time=16.2s
+CNN IR5_weighted_ce_s2026 val_MacroF1=0.8090 epoch=6 time=15.5s
+CNN IR5_focal_loss_s42 val_MacroF1=0.7833 epoch=5 time=14.3s
+CNN IR5_focal_loss_s123 val_MacroF1=0.8112 epoch=8 time=15.5s
+CNN IR5_focal_loss_s2026 val_MacroF1=0.8015 epoch=7 time=16.0s
+CNN IR10_baseline_ce_s42 val_MacroF1=0.7200 epoch=8 time=15.4s
+CNN IR10_baseline_ce_s123 val_MacroF1=0.7759 epoch=8 time=15.0s
+CNN IR10_baseline_ce_s2026 val_MacroF1=0.7450 epoch=6 time=14.9s
+CNN IR10_oversampling_s42 val_MacroF1=0.8298 epoch=7 time=15.2s
+CNN IR10_oversampling_s123 val_MacroF1=0.8409 epoch=8 time=14.7s
+CNN IR10_oversampling_s2026 val_MacroF1=0.8201 epoch=8 time=15.7s
+CNN IR10_weighted_ce_s42 val_MacroF1=0.8153 epoch=7 time=15.5s
+CNN IR10_weighted_ce_s123 val_MacroF1=0.8300 epoch=7 time=16.0s
+CNN IR10_weighted_ce_s2026 val_MacroF1=0.8192 epoch=8 time=14.5s
+CNN IR10_focal_loss_s42 val_MacroF1=0.7330 epoch=8 time=15.1s
+CNN IR10_focal_loss_s123 val_MacroF1=0.7922 epoch=8 time=14.4s
+CNN IR10_focal_loss_s2026 val_MacroF1=0.7491 epoch=8 time=15.1s

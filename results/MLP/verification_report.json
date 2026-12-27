@@ -1,0 +1,18 @@
+{
+  "reproduction_directory": "results/reproduction",
+  "planned_runs": 36,
+  "checkpoint_count": 36,
+  "history_count": 36,
+  "metadata_count": 36,
+  "errors": [],
+  "warnings": [
+    "旧版results/formal与本次results/reproduction有17行Accuracy不同；请勿混用旧报告数值与新预测。"
+  ],
+  "archived_comparison": {
+    "archived_scores_present": true,
+    "common_rows": 72,
+    "different_accuracy_rows": 17,
+    "max_abs_accuracy_difference": 0.017000000000000015
+  },
+  "reproduction_integrity_passed": true
+}

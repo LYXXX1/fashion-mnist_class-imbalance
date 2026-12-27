@@ -1,0 +1,26 @@
+{
+  "configuration": {
+    "network": "Flatten(784)-Linear(784,64)-ReLU-Linear(64,32)-ReLU-Linear(32,10)",
+    "optimizer": "Adam",
+    "learning_rate": 0.001,
+    "batch_size": 128,
+    "epochs": 8,
+    "focal_gamma": 2,
+    "samples_per_epoch": 6600,
+    "checkpoint_metric": "validation_macro_f1",
+    "focal_alpha": 1,
+    "device": "CPU",
+    "blas_threads": 1
+  },
+  "code_sha256": "78272ef244e318fcd7844821dab73314f29c06c1cfdceacadf9064488cd094ad",
+  "split_sha256": "d52e9e6b767221bd54c528baa2349b64e55e6ab4fce6fef8e3c72853ba270872",
+  "condition": "IR10",
+  "strategy": "baseline_ce",
+  "seed": 42,
+  "numpy": "2.3.5",
+  "python": "3.13.5",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "best_epoch": 6,
+  "val_macro_f1": 0.7676768114465312,
+  "runtime_sec": 0.423
+}

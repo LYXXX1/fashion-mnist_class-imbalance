@@ -1,0 +1,9 @@
+{
+  "mlp_score_rows": 72,
+  "cnn_score_rows": 72,
+  "combined_score_rows": 144,
+  "summary_groups": 48,
+  "paired_differences": 72,
+  "errors": [],
+  "integrity_passed": true
+}

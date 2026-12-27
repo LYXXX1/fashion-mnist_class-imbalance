@@ -1,0 +1,71 @@
+﻿split,class_id,class_name,group,count
+val,0,T-shirt/top,minority_group,200
+val,1,Trouser,majority_group,200
+val,2,Pullover,minority_group,200
+val,3,Dress,minority_group,200
+val,4,Coat,majority_group,200
+val,5,Sandal,majority_group,200
+val,6,Shirt,minority_group,200
+val,7,Sneaker,majority_group,200
+val,8,Bag,minority_group,200
+val,9,Ankle boot,majority_group,200
+train_pool,0,T-shirt/top,minority_group,5800
+train_pool,1,Trouser,majority_group,5800
+train_pool,2,Pullover,minority_group,5800
+train_pool,3,Dress,minority_group,5800
+train_pool,4,Coat,majority_group,5800
+train_pool,5,Sandal,majority_group,5800
+train_pool,6,Shirt,minority_group,5800
+train_pool,7,Sneaker,majority_group,5800
+train_pool,8,Bag,minority_group,5800
+train_pool,9,Ankle boot,majority_group,5800
+train_IR1,0,T-shirt/top,minority_group,660
+train_IR1,1,Trouser,majority_group,660
+train_IR1,2,Pullover,minority_group,660
+train_IR1,3,Dress,minority_group,660
+train_IR1,4,Coat,majority_group,660
+train_IR1,5,Sandal,majority_group,660
+train_IR1,6,Shirt,minority_group,660
+train_IR1,7,Sneaker,majority_group,660
+train_IR1,8,Bag,minority_group,660
+train_IR1,9,Ankle boot,majority_group,660
+train_IR5,0,T-shirt/top,minority_group,220
+train_IR5,1,Trouser,majority_group,1100
+train_IR5,2,Pullover,minority_group,220
+train_IR5,3,Dress,minority_group,220
+train_IR5,4,Coat,majority_group,1100
+train_IR5,5,Sandal,majority_group,1100
+train_IR5,6,Shirt,minority_group,220
+train_IR5,7,Sneaker,majority_group,1100
+train_IR5,8,Bag,minority_group,220
+train_IR5,9,Ankle boot,majority_group,1100
+train_IR10,0,T-shirt/top,minority_group,120
+train_IR10,1,Trouser,majority_group,1200
+train_IR10,2,Pullover,minority_group,120
+train_IR10,3,Dress,minority_group,120
+train_IR10,4,Coat,majority_group,1200
+train_IR10,5,Sandal,majority_group,1200
+train_IR10,6,Shirt,minority_group,120
+train_IR10,7,Sneaker,majority_group,1200
+train_IR10,8,Bag,minority_group,120
+train_IR10,9,Ankle boot,majority_group,1200
+test_full,0,T-shirt/top,minority_group,1000
+test_full,1,Trouser,majority_group,1000
+test_full,2,Pullover,minority_group,1000
+test_full,3,Dress,minority_group,1000
+test_full,4,Coat,majority_group,1000
+test_full,5,Sandal,majority_group,1000
+test_full,6,Shirt,minority_group,1000
+test_full,7,Sneaker,majority_group,1000
+test_full,8,Bag,minority_group,1000
+test_full,9,Ankle boot,majority_group,1000
+test_IR5_aux,0,T-shirt/top,minority_group,100
+test_IR5_aux,1,Trouser,majority_group,500
+test_IR5_aux,2,Pullover,minority_group,100
+test_IR5_aux,3,Dress,minority_group,100
+test_IR5_aux,4,Coat,majority_group,500
+test_IR5_aux,5,Sandal,majority_group,500
+test_IR5_aux,6,Shirt,minority_group,100
+test_IR5_aux,7,Sneaker,majority_group,500
+test_IR5_aux,8,Bag,minority_group,100
+test_IR5_aux,9,Ankle boot,majority_group,500

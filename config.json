@@ -1,0 +1,64 @@
+{
+  "dataset": "Fashion-MNIST",
+  "split_seed": 314159,
+  "test_subset_seed": 271828,
+  "group_assignment_seed": 2026,
+  "majority_classes": [
+    1,
+    4,
+    5,
+    7,
+    9
+  ],
+  "minority_classes": [
+    0,
+    2,
+    3,
+    6,
+    8
+  ],
+  "validation_per_class": 200,
+  "train_per_condition": 6600,
+  "conditions": {
+    "IR1": {
+      "majority_per_class": 660,
+      "minority_per_class": 660
+    },
+    "IR5": {
+      "majority_per_class": 1100,
+      "minority_per_class": 220
+    },
+    "IR10": {
+      "majority_per_class": 1200,
+      "minority_per_class": 120
+    }
+  },
+  "auxiliary_test_IR5": {
+    "majority_per_class": 500,
+    "minority_per_class": 100
+  },
+  "training_seeds": [
+    42,
+    123,
+    2026
+  ],
+  "strategies": [
+    "baseline_ce",
+    "oversampling",
+    "weighted_ce",
+    "focal_loss"
+  ],
+  "training_settings": {
+    "network": "Flatten(784)-Linear(784,64)-ReLU-Linear(64,32)-ReLU-Linear(32,10)",
+    "optimizer": "Adam",
+    "learning_rate": 0.001,
+    "batch_size": 128,
+    "epochs": 8,
+    "focal_gamma": 2,
+    "samples_per_epoch": 6600,
+    "checkpoint_metric": "validation_macro_f1",
+    "focal_alpha": 1,
+    "device": "CPU",
+    "blas_threads": 1
+  }
+}
