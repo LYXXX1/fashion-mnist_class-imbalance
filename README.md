@@ -139,6 +139,7 @@ python3.13 -m venv .venv
 | `verify_cnn.py` | 检查 CNN 训练产物和预测评分的一致性 |
 | `verify_architecture_comparison.py` | 检查 MLP/CNN 合并评分、汇总统计和配对比较结果 |
 | `个人贡献说明.md` | 个人贡献说明模板，请按实际情况填写 |
+| `结果摘要.md` | 已完成实验的主要结果摘要 |
 
 ### 3.2 数据与结果目录
 
@@ -221,7 +222,7 @@ python3.13 -m venv .venv
 .\.venv\Scripts\python.exe train.py --out results/MLP
 .\.venv\Scripts\python.exe evaluate.py --out results/MLP
 .\.venv\Scripts\python.exe plot_results.py --out results/MLP
-.\.venv\Scripts\python.exe verify_reproduction.py --out results/MLP --archive results/formal
+.\.venv\Scripts\python.exe verify_MLP.py --out results/MLP --archive results/formal
 ```
 
 说明：
